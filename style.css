@@ -1,0 +1,24 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #222222;
+    color: white;
+    padding: 20px;
+}
+
+.usuario {
+    float: right;
+    background-color: #444444;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.banner {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    margin-top: 20px;
+}
