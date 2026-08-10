@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+}
+
+main {
+    padding: 30px;
+}
+
+main h1 {
+    text-align: center;
+    color: #222222;
+}
+
+.noticias {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.noticia {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #bbbbbb;
+}
+
+.noticia img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.noticia h2 {
+    color: #222222;
+}
+
+.noticia p {
+    color: #555555;
+    line-height: 1.5;
+}
