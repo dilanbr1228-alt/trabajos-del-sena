@@ -1,36 +1,50 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-<<<<<<< HEAD
+    background-color: #eeeeee;
 }
 
-header {
+/* HEADER */
+.header {
     background-color: #222222;
     color: white;
-    padding: 20px;
+    padding: 25px;
 }
 
-.usuario {
+.header h1 {
+    margin: 0 0 30px 0;
+    font-size: 45px;
+}
+
+.header button {
     float: right;
     background-color: #444444;
-    padding: 10px;
-    border-radius: 5px;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.header button:active {
+    transform: scale(0.95);
 }
 
 .banner {
     width: 100%;
-    height: 250px;
+    height: 300px;
     object-fit: cover;
     margin-top: 20px;
-=======
-    background-color: #eeeeee;
+    border-radius: 5px;
 }
 
+/* MAIN */
 main {
     padding: 30px;
 }
 
-main h1 {
+main h2 {
     text-align: center;
     color: #222222;
 }
@@ -56,12 +70,28 @@ main h1 {
     border-radius: 8px;
 }
 
-.noticia h2 {
+.noticia h3 {
     color: #222222;
 }
 
 .noticia p {
     color: #555555;
     line-height: 1.5;
->>>>>>> rama-main
+}
+
+/* FOOTER */
+.footer {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 40px;
+    margin-top: 50px;
+}
+
+.footer h2 {
+    margin-bottom: 20px;
+}
+
+.footer p {
+    margin: 10px;
 }
